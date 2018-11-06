@@ -1,6 +1,6 @@
 * Accounts von Nutzern welche länger als der entsprechende config Wert inaktiv waren (USER_INACTIVITY_BEFORE_DELETE) erhalten ein Ablaufdatum 
 * dieses Ablaufdatum ist das aktuelle Datum plus der config Eintrag USER_INACTIVITY_TIME_TILL_DELETE (z.B. 3 Wochen)
-* Nutzer erhalten eine entsprechende Infomail und die Möglichkeit der Löschung zu wiedersprechen (Nuter deren ccount ain Ablaufdatum haben werden nach dem Login gefragt ob sie wirklich gelöscht werden wollen)
+* Nutzer erhalten eine entsprechende Infomail und die Möglichkeit der Löschung zu wiedersprechen (Nutzer deren Account ain Ablaufdatum haben werden nach dem Login gefragt ob sie wirklich gelöscht werden wollen)
 * Nutzer erhalten vor der tatsächlichen Löschung noch eine Erinnerungsmail  
 * Nach Erreichen des Ablaufdatums können Sie sich nicht mehr einloggen (derzeit wird der Account aber noch nicht gelöscht)
  
