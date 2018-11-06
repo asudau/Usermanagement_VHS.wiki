@@ -5,7 +5,7 @@
 * Nach Erreichen des Ablaufdatums können Sie sich nicht mehr einloggen (derzeit wird der Account aber noch nicht gelöscht)
  
 * Nutzer an welche die Mails nicht zugestellt werden konnte werden derzeit nicht zur Löschung vorgemerkt. Das soll ggf. noch geändert werden
-* Nutzer die als einziger Dozent in einer Veranstaltung eingetragen sind sollten nicht gelöscht werden, dafür braucht es noch einen gesonderte Prozess
+* Nutzer die als einziger Dozent in einer Veranstaltung eingetragen sind sollten nicht gelöscht werden, dafür braucht es noch einen gesonderten Prozess, s. Ticket #1
 
 * Nutzer können über eine Admin Oberfläche von dieser gesamtregelung ausgenommen werden dh. sie werden auch bei Inaktivität nicht gelöscht
 
